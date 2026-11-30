@@ -1,2 +1,2 @@
-# superagent-playground
+Hello, superagent
 Playground for dsh-superagent
